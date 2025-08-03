@@ -1,0 +1,110 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55); /* Deep blue gradient */
+    font-family: 'Arial', sans-serif;
+    color: #ffffff; /* White for general text */
+    padding: 20px;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.95); /* Slightly transparent white */
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.login-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+}
+
+.login-box h2 {
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #243b55; /* Darker blue for contrast */
+    font-weight: bold;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.input-group {
+    margin: 20px 0;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.5);
+}
+
+.login-btn, .google-btn {
+    display: block;
+    width: 100%;
+    margin: 15px 0;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, color 0.2s ease;
+}
+
+.login-btn {
+    background: linear-gradient(135deg, #062b53, #1b4f72); /* Deep ocean blue gradient */
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.login-btn:hover {
+    background: linear-gradient(135deg, #8ca8c5, #6d8bb0); /* Lighter gradient */
+    color: #062b53; /* Complementary text color */
+    transform: translateY(-2px);
+}
+
+.google-btn {
+    background: linear-gradient(135deg, #db4437, #d63929); /* Bold red gradient */
+    color: #ffffff;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.google-btn:hover {
+    background: linear-gradient(135deg, #f56c5c, #d63929); /* Lighter red */
+    color: #730000; /* Slightly darker red text for contrast */
+    transform: translateY(-2px);
+}
+
+.login-box p {
+    color: #555; /* Subtle gray for supporting text */
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+@media screen and (max-width: 768px) {
+    .login-box {
+        padding: 30px;
+    }
+
+    .login-box h2 {
+        font-size: 24px;
+    }
+
+    .login-btn, .google-btn {
+        font-size: 16px;
+    }
+}

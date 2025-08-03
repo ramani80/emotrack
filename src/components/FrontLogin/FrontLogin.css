@@ -1,0 +1,283 @@
+.login-container {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #FF9F43 0%, #FFB067 100%);
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Animation */
+.animation-wrapper {
+  position: fixed;
+  color:#FFAE42;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.bubble {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.1);
+  animation: float 20s infinite;
+  backdrop-filter: blur(5px);
+}
+
+.bubble-1 {
+  width: 200px;
+  height: 200px;
+  left: 10%;
+  top: 20%;
+  animation-delay: -2s;
+}
+
+.bubble-2 {
+  width: 150px;
+  height: 150px;
+  right: 15%;
+  top: 40%;
+  animation-delay: -5s;
+}
+
+.bubble-3 {
+  width: 120px;
+  height: 120px;
+  left: 30%;
+  bottom: 20%;
+  animation-delay: -8s;
+}
+
+.bubble-4 {
+  width: 180px;
+  height: 180px;
+  right: 25%;
+  bottom: 30%;
+  animation-delay: -11s;
+}
+
+/* Lock Icon */
+.lock-icon {
+  position: absolute;
+  top: 40px;
+  right: 40px;
+  width: 60px;
+  height: 60px;
+  background: #FF4B8B;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(255, 75, 139, 0.3);
+  z-index: 2;
+  animation: pulse 2s infinite;
+}
+
+.lock-icon svg {
+  width: 30px;
+  height: 30px;
+  color: white;
+}
+
+.login-card {
+  width: 100%;
+  max-width: 500px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 24px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+  padding: 40px;
+  position: relative;
+  z-index: 1;
+  backdrop-filter: blur(10px);
+  animation: cardFloat 0.8s ease-out;
+}
+
+.header-section {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.header-section h1 {
+  font-size: 36px;
+  background: linear-gradient(135deg, #6C2FD9 0%, #9B6DFF 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.header-section p {
+  color: #6B7280;
+  font-size: 18px;
+}
+
+.roles-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.role-button {
+  width: 100%;
+  padding: 24px;
+  border: none;
+  border-radius: 16px;
+  background: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(107, 114, 128, 0.1);
+}
+
+.icon-wrapper {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.role-icon {
+  width: 24px;
+  height: 24px;
+  color: #6B7280;
+  transition: all 0.3s ease;
+}
+
+.button-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+}
+
+.role-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 4px;
+  transition: all 0.3s ease;
+}
+
+.role-description {
+  font-size: 14px;
+  color: #6B7280;
+  transition: all 0.3s ease;
+}
+
+/* Button Hover States */
+.role-button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.role-button.employee:hover {
+  background: linear-gradient(135deg, #6C2FD9 0%, #9B6DFF 100%);
+}
+
+.role-button.manager:hover {
+  background: linear-gradient(135deg, #FF4B8B 0%, #FF6B9F 100%);
+}
+
+.role-button.group-manager:hover {
+  background: linear-gradient(135deg, #FF9F43 0%, #FFB067 100%);
+}
+
+.role-button:hover .role-title,
+.role-button:hover .role-description,
+.role-button:hover .role-icon {
+  color: white;
+}
+
+/* Animations */
+@keyframes cardFloat {
+  0% {
+      opacity: 0;
+      transform: translateY(20px);
+  }
+  100% {
+      opacity: 1;
+      transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+      transform: translateY(0) rotate(0deg);
+  }
+  25% {
+      transform: translateY(-20px) rotate(5deg);
+  }
+  50% {
+      transform: translateY(0) rotate(10deg);
+  }
+  75% {
+      transform: translateY(20px) rotate(5deg);
+  }
+}
+
+@keyframes pulse {
+  0% {
+      transform: scale(1);
+      box-shadow: 0 4px 20px rgba(255, 75, 139, 0.3);
+  }
+  50% {
+      transform: scale(1.05);
+      box-shadow: 0 4px 30px rgba(255, 75, 139, 0.4);
+  }
+  100% {
+      transform: scale(1);
+      box-shadow: 0 4px 20px rgba(255, 75, 139, 0.3);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 640px) {
+  .login-card {
+      padding: 30px 20px;
+      margin: 20px;
+  }
+
+  .header-section h1 {
+      font-size: 28px;
+  }
+
+  .role-button {
+      padding: 16px;
+  }
+
+  .icon-wrapper {
+      width: 40px;
+      height: 40px;
+  }
+
+  .role-title {
+      font-size: 16px;
+  }
+
+  .role-description {
+      font-size: 13px;
+  }
+
+  .lock-icon {
+      width: 40px;
+      height: 40px;
+      top: 20px;
+      right: 20px;
+  }
+
+  .lock-icon svg {
+      width: 20px;
+      height: 20px;
+  }
+}
